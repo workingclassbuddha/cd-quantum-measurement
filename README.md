@@ -9,6 +9,13 @@ Exploratory, falsifiable scaffold for testing whether record accessibility, reco
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Status](https://img.shields.io/badge/scientific%20claim-conservative-blue)
 
+## Start here
+
+- [Research status and limits](#current-research-state) — the present empirical question and evidence boundary.
+- [Reproduce the experiments](#quick-start) — setup and commands.
+- [Independent validation tracker](https://github.com/workingclassbuddha/cd-quantum-measurement/issues/1) — unresolved replication work.
+- [CAESAR](https://github.com/workingclassbuddha/Caeser) — a separate Constraint Dynamics research programme on embodied learning, not independent evidence for the quantum hypothesis.
+
 ## At A Glance
 
 This repository is a research scaffold, not a finished theory of collapse. It turns a Constraint Dynamics question into reproducible empirical tests:
