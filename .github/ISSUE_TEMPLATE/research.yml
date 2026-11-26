@@ -1,0 +1,30 @@
+name: Research replication or dataset proposal
+description: Report a replication, a data source or a model comparison.
+title: "[Research]: "
+body:
+  - type: textarea
+    id: source
+    attributes:
+      label: Paper or dataset provenance
+      description: DOI or source URL, figure/table, extraction method, units and data reuse terms.
+    validations:
+      required: true
+  - type: textarea
+    id: method
+    attributes:
+      label: Question, method and comparator
+      description: State the tested prediction, baseline, calibration and whether this is held-out or exploratory.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidence and uncertainties
+      description: Exact command, commit, outputs, uncertainty estimates and limitations if available.
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope
+      options:
+        - label: I distinguish source data, reconstructed data and simulated data.
+          required: true
